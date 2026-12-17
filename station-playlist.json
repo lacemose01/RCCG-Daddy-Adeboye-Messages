@@ -1,35 +1,6 @@
 {
   "schedules": [
     {
-      "startAt": "2026-11-23T17:43:25.948Z",
-      "tracks": [
-        {
-          "title": "Daddy Adeboye Preaching 1",
-          "speaker": "Grace Radio",
-          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1795446459/PASTOR-E-A-ADEBOYE-SERMON-THE-WA_rwpymf.mp3",
-          "durationSeconds": 6372.554014
-        },
-        {
-          "title": "Daddy Adeboye Preaching 2",
-          "speaker": "Grace Radio",
-          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1795446454/Pastor-EA-Adeboye-Mountain-Mover_f72ffj.mp3",
-          "durationSeconds": 5873.046349
-        },
-        {
-          "title": "Daddy Adeboye Preaching 3",
-          "speaker": "Grace Radio",
-          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1795446444/PASTOR-EA-ADEBOYES-SERMON-RCCG-A_xqfsch.mp3",
-          "durationSeconds": 4963.381406
-        },
-        {
-          "title": "Daddy Adeboye Preaching 4",
-          "speaker": "Grace Radio",
-          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1795446428/PASTOR-EA-ADEBOYE-SERMON-THE-FEA_sesxhn.mp3",
-          "durationSeconds": 3705.765442
-        }
-      ]
-    },
-    {
       "startAt": "2026-12-17T11:04:11.175Z",
       "tracks": [
         {
@@ -40,6 +11,191 @@
         },
         {
           "title": "Mountain Mover",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1795446454/Pastor-EA-Adeboye-Mountain-Mover_f72ffj.mp3",
+          "durationSeconds": 5873.046349
+        },
+        {
+          "title": "Daddy Adeboye Ministering",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1795446444/PASTOR-EA-ADEBOYES-SERMON-RCCG-A_xqfsch.mp3",
+          "durationSeconds": 4963.381406
+        },
+        {
+          "title": "Daddy Adeboye Ministering The Feast",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1795446428/PASTOR-EA-ADEBOYE-SERMON-THE-FEA_sesxhn.mp3",
+          "durationSeconds": 3705.765442
+        },
+        {
+          "title": "Daddy Adeboye: Double Portion",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461995/Pastor-EA-Adeboye-Sermon-RCCG-DOUBLE_PORTION_pmewhy.mp3",
+          "durationSeconds": 8840.207619
+        },
+        {
+          "title": "Daddy Adeboye: New Beginning",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461984/Pastor-E-A-Adeboye-Sermon-RCCG-A_NEW_BEGINNING_xneboe.mp3",
+          "durationSeconds": 5215.666213
+        },
+        {
+          "title": "Daddy Adeboye: October Holy Ghost Service",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461975/RCCG-OCTOBER-2026-HOLY-GHOST-SER_warbby.mp3",
+          "durationSeconds": 7267.520726
+        },
+        {
+          "title": "Daddy Adeboye: The Word",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461973/Pastor-EA-Adeboye-Sermon-RCCG-Se_zbk2y8.mp3",
+          "durationSeconds": 8305.773923
+        },
+        {
+          "title": "Daddy Adeboye: The Way Maker",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461959/PASTOR-E-A-ADEBOYE-SERMON-THE-WAY_MAKER_qzlixd.mp3",
+          "durationSeconds": 6372.554014
+        },
+        {
+          "title": "Daddy Adeboye: Holy Ghost Service",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461956/PASTOR-EA-ADEBOYE-MESSAGE-HOLY_GHOST_SERVICE_aqjsbz.mp3",
+          "durationSeconds": 6893.865215
+        },
+        {
+          "title": "Daddy Adeboye: Ministering",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461934/Pastor-EA-Adeboye-Sermon-RCCG-IN_hrqlhr.mp3",
+          "durationSeconds": 5187.546848
+        },
+        {
+          "title": "Daddy Adeboye: Miracle Worker",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461934/PASTOR-EA-ADEBOYE-SERMON-MIRACLE_vh99fv.mp3",
+          "durationSeconds": 7205.059048
+        },
+        {
+          "title": "Daddy Adeboye: Ministering",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461932/Pastor-EA-Adeboye-Sermon-RCCG-Ja_us1don.mp3",
+          "durationSeconds": 6997.820952
+        },
+        {
+          "title": "Daddy Adeboye: May Holy Ghost Service",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461931/Pastor-EA-Adeboye-Sermon-RCCG-HOLY_GHOST_SERVICE_tqtq9z.mp3",
+          "durationSeconds": 8291.427846
+        },
+        {
+          "title": "Daddy Adeboye: Mountain Mover 2",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461930/Pastor-EA-Adeboye-Mountain-Mover_by4byl.mp3",
+          "durationSeconds": 5873.046349
+        },
+        {
+          "title": "Daddy Adeboye: Waging War",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461928/PASTOR-EA-ADEBOYE-SERMON-WAGING_WAR_tgitbt.mp3",
+          "durationSeconds": 3295.936
+        },
+        {
+          "title": "Daddy Adeboye: His Power",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461909/PASTOR-EA-ADEBOYE-SERMON-HIS-POWER_jn7ymn.mp3",
+          "durationSeconds": 7580.734694
+        },
+        {
+          "title": "Daddy Adeboye: Lifted",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461896/PASTOR-EA-ADEBOYE-SERMON-LIFTED_fl1dpw.mp3",
+          "durationSeconds": 6700.930612
+        },
+        {
+          "title": "Daddy Adeboye: Deliverance",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461894/PASTOR-EA-ADEBOYE-SERMON-DELIVERANCE_ms8y4j.mp3",
+          "durationSeconds": 6500.054785
+        },
+        {
+          "title": "Daddy Adeboye: Ministering",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461865/PASTOR-EA-ADEBOYES-SERMON-RCCG-A_bvhlby.mp3",
+          "durationSeconds": 4963.381406
+        },
+        {
+          "title": "Daddy Adeboye: Uncommon Favour",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461794/PASTOR-EA-ADEBOYE-SERMON-UNCOMMON_FAVOUR_wakwdk.mp3",
+          "durationSeconds": 3067.739146
+        },
+        {
+          "title": "Daddy Adeboye: Ministering",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461790/PASTOR-EA-ADEBOYE-SERMON-THE-FEA_j0wabv.mp3",
+          "durationSeconds": 3705.765442
+        },
+        {
+          "title": "Daddy Adeboye: Helper",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461650/PASTOR-EA-ADEBOYE-SERMON-HELPERS_whgpjt.mp3",
+          "durationSeconds": 4225.126168
+        },
+        {
+          "title": "Daddy Adeboye: Oil of Gladness",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461620/PAASTOR-EA-ADEBOYE-SERMON-OIL-OF_GLADNESS_afmk0g.mp3",
+          "durationSeconds": 4251.295057
+        },
+        {
+          "title": "Daddy Adeboye: Service at Dunamis Church",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461571/Pastor-EA-Adeboye-Sermon-DUNAMIS_bboqqs.mp3",
+          "durationSeconds": 4206.526984
+        },
+        {
+          "title": "Daddy Adeboye: Bible Study",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461568/PASTOR-EA-ADEBOYE-BIBLE-STUDY_l8gwt9.mp3",
+          "durationSeconds": 3501.592396
+        },
+        {
+          "title": "Daddy Adeboye: Making Amazing Miracles",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461527/Making-Amazing-Miracles-by-Pasto_fbfylx.mp3",
+          "durationSeconds": 3367.829333
+        },
+        {
+          "title": "Daddy Adeboye: Divine Visitation",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461525/PASTOR-EA-ADEBOYE-SERMON-DIVINE_VISITATION_jzrojb.mp3",
+          "durationSeconds": 2602.840833
+        },
+        {
+          "title": "Daddy Adeboye: More than Conquerors",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1797461487/More-than-conqueror-2010-convent_gbentj.mp3",
+          "durationSeconds": 3053.331167
+        },
+        {
+          "title": "Hymn: Most Ancient of all Mysteries",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1791505547/Most_Ancient_of_All_Mysteries_dehwbl.mp3",
+          "durationSeconds": 208.143673
+        }
+      ]
+    },
+    {
+      "startAt": "2026-12-19T07:07:27.639Z",
+      "tracks": [
+        {
+          "title": "Daddy Adeboye Ministering The Way Maker",
+          "speaker": "Grace Radio",
+          "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1795446459/PASTOR-E-A-ADEBOYE-SERMON-THE-WA_rwpymf.mp3",
+          "durationSeconds": 6372.554014
+        },
+        {
+          "title": "Mountain Mover Pt 1",
           "speaker": "Grace Radio",
           "url": "https://res.cloudinary.com/dcmcezlkd/video/upload/v1795446454/Pastor-EA-Adeboye-Mountain-Mover_f72ffj.mp3",
           "durationSeconds": 5873.046349
